@@ -11,8 +11,8 @@ documentation = "https://docs.rs/tower-sessions-file-store"
 readme = "./readme.md"
 
 [dependencies]
-async-trait = "0.1.83"
-serde_json = "1.0.132"
-time = "0.3.36"
-tokio = { version = "1.41.0", features = ["fs"] }
+async-trait = "0.1.89"
+serde_json = "1.0.149"
+time = "0.3.47"
+tokio = { version = "1.50.0", features = ["fs"] }
 tower-sessions-core = { version = "0.14.0", features = ["deletion-task"] }
